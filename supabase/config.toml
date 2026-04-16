@@ -1,0 +1,4 @@
+project_id = "pzyilryohknjvtkanpse"
+
+[functions.generate-itinerary]
+verify_jwt = false
